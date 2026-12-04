@@ -1,0 +1,16 @@
+# Ignore Office temporary lock files
+~$*
+
+# Inside Pentest/, ignore everything except directories and Markdown (.md / .MD) files
+/Pentest/**
+!/Pentest/**/
+!/Pentest/**/*.md
+!/Pentest/**/*.MD
+
+# Always ignore node_modules and tool caches everywhere (including inside Pentest/)
+**/node_modules/
+**/node_modules/**
+**/.playwright-mcp/
+**/.playwright-mcp/**
+**/.codegraph/
+**/.codegraph/**
